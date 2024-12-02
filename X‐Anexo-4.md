@@ -186,7 +186,3 @@
   1. Clase abstracta `Producto` con un método abstracto `precio_final()`.  
   2. Clases hijas `Libro`, `Electrodomestico`, `Ropa` que implementen el método `precio_final()` para calcular el precio después de aplicar un descuento.
   3. Implementa un método `detalles()` en cada clase hija para mostrar la información del producto.
-
----
-
-¿Listo para la **Semana 5** o quieres hacer algún ajuste en esta? 😊
