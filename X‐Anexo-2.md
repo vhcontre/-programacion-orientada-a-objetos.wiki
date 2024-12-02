@@ -1,4 +1,4 @@
-### **Temario**
+### **Abstracción y Encapsulamiento**
 #### **Objetivos**
 1. Comprender qué es la abstracción y cómo se utiliza para simplificar sistemas complejos.
 2. Explorar el concepto de encapsulamiento y su importancia en la POO.
