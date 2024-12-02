@@ -1,3 +1,4 @@
+### **Temario**
 #### **Objetivos**
 1. Comprender qué es la Programación Orientada a Objetos (POO) y sus ventajas frente a otros paradigmas de programación.
 2. Conocer los conceptos clave de POO: clases, objetos, atributos y métodos.
