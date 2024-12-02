@@ -1,3 +1,7 @@
+### **Clases y Objetos**  
+
+---
+
 El segundo día en el Códex Virtual comenzó con un desafío inesperado. Ada llevó a sus estudiantes a una llanura vacía, donde todo estaba en blanco. Los estudiantes miraron a su alrededor, confundidos.  
 
 - "Hoy construiremos desde cero", anunció Ada. "Para crear algo, primero necesitamos un plano. En programación, ese plano se llama **clase**. Sin clases, no hay objetos".  
