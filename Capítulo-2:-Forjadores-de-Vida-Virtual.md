@@ -1,4 +1,4 @@
-Introducción a la Programación Orientada a Objetos
+Clases y Objetos
 ---
 El segundo día en el Códex Virtual comenzó con un desafío inesperado. Ada llevó a sus estudiantes a una llanura vacía, donde todo estaba en blanco. Los estudiantes miraron a su alrededor, confundidos.  
 
