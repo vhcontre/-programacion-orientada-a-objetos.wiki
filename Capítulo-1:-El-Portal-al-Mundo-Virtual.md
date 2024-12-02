@@ -1,3 +1,5 @@
+Introducción a la Programación Orientada a Objetos
+---
 Ada Lovelace ajustó su gafas mientras encendía el proyector holográfico del laboratorio. Los estudiantes observaban con atención, algunos curiosos y otros confundidos. El aula se llenó de un suave zumbido mientras las luces descendían y un portal virtual comenzaba a materializarse frente a ellos.  
 
 - "Bienvenidos al Códex Virtual", comenzó Ada con voz firme. "Hoy aprenderemos a **pensar en objetos**. Pero antes, quiero que entiendan algo importante: este no será un curso tradicional. Aquí no solo programaremos; también exploraremos cómo funciona su mente al aprender".  
