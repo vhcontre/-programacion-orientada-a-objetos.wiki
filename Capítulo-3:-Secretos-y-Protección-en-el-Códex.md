@@ -136,8 +136,6 @@ Ada dejó la siguiente tarea:
 2. **Analogía:** Atributos como contenido de una caja fuerte; métodos como la combinación que regula el acceso.  
 3. **Técnica neurocientífica:** Aprender resolviendo problemas fortalece las habilidades de razonamiento lógico y retención.  
 
-**Anexo Teórico**
-
-💍 [Encapsulamiento](https://github.com/vhcontre/-programacion-orientada-a-objetos/wiki/X%E2%80%90Clase-2:-Abstracci%C3%B3n-y-Encapsulamiento)
+**Anexo Teórico**: 💍 [Encapsulamiento](https://github.com/vhcontre/-programacion-orientada-a-objetos/wiki/X%E2%80%90Clase-2:-Abstracci%C3%B3n-y-Encapsulamiento)
 
 **Avance al próximo capítulo:** En la próxima lección, los estudiantes explorarán cómo las clases pueden heredar características y comportamientos de otras, introduciéndose en el mundo de la **herencia**.  
