@@ -113,7 +113,7 @@ Max dice: ¡Guau!
    ISBN: 978-1590282410.  
    Capítulo 12: Object-Oriented Programming.
 
-3. Python Software Foundation. (n.d.). *Classes*. En [Python Official Documentation](https://docs.python.org/3/tutorial/classes.html).
+3. Python Software Foundation. (n.d.). *Classes*. En [Python Official Documentation](https://docs.python.org/es/3.13/tutorial/classes.html).
 
 ---
 
