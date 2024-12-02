@@ -1,4 +1,4 @@
-Capítulo 4: Herencia
+Herencia
 ---
 
 El Códex Virtual los llevó esta vez a una biblioteca infinita, con estanterías que parecían extenderse más allá del horizonte. Los estudiantes miraron con asombro las paredes llenas de libros que flotaban suavemente en el aire. En el centro de la biblioteca, Ada los esperaba con un libro abierto en sus manos.  
