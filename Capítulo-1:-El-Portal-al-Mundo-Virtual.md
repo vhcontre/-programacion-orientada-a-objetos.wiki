@@ -90,4 +90,6 @@ Un estudiante murmuró mientras salía del aula:
 2. **Técnica neurocientífica:** Asociar conceptos abstractos con imágenes y experiencias.  
 3. **Ejercicio:** Crear clases y objetos para entender su estructura y propósito.  
 
+**Anexo Teórico**: 💍 [Introducción a POO](https://github.com/vhcontre/-programacion-orientada-a-objetos/wiki/X%E2%80%90Anexo-1:-Introducci%C3%B3n-a-la-Programaci%C3%B3n-Orientada-a-Objetos)
+
 **Avance al próximo capítulo:** Los estudiantes aprenderán a construir el plano maestro: las clases.
