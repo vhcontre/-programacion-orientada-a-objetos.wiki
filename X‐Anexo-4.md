@@ -1,5 +1,5 @@
 
-### **Anexo 4: Interfaces y Clases Abstractas**
+### **Interfaces y Clases Abstractas**
 
 #### **Objetivos**
 1. Comprender el concepto de **interfaces** en la programación orientada a objetos (POO).
@@ -177,7 +177,7 @@
    ISBN: 978-1590595190.  
    Capítulo 8: Inheritance, Polymorphism, and Abstract Classes.
 
-3. Python Software Foundation. (n.d.). *Abstract Base Classes*. En [[Python Official Documentation](https://docs.python.org/3/library/abc.html)](https://docs.python.org/3/library/abc.html).
+3. Python Software Foundation. (n.d.). *Abstract Base Classes*. En [[Python Official Documentation](https://docs.python.org/es/3.13/library/abc.html)]
 
 ---
 
