@@ -174,7 +174,7 @@ print(calcular_costo(aereo))      # 100
    ISBN: 978-0132350883.  
    Capítulo 7: SRP, OCP y DIP.
 
-3. Python Software Foundation. (n.d.). *Inheritance*. En [[Python Official Documentation](https://docs.python.org/3/tutorial/classes.html#inheritance)](https://docs.python.org/3/tutorial/classes.html#inheritance).
+3. Python Software Foundation. (n.d.). *Inheritance*. En [[Python Official Documentation](https://docs.python.org/es/3.13/tutorial/classes.html#inheritance)]
 
 ---
 
