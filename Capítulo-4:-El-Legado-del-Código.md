@@ -150,4 +150,6 @@ Para reforzar el aprendizaje, Ada les dejó la siguiente tarea:
 2. **Analogía:** Familias y legados genéticos.  
 3. **Técnica neurocientífica:** Relacionar conceptos nuevos con estructuras familiares mejora la comprensión.  
 
+**Anexo Teórico**: 💍 [Herencia](https://github.com/vhcontre/-programacion-orientada-a-objetos/wiki/X%E2%80%90Anexo-4)
+
 **Avance al próximo capítulo:** En la siguiente lección, los estudiantes descubrirán cómo usar la **polimorfismo** para dar aún más flexibilidad a sus objetos y métodos.  
