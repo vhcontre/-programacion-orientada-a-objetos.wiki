@@ -154,3 +154,5 @@ print(f"Perímetro: {rectangulo1.calcular_perimetro()}")  # Perímetro: 30
 2. Usa el **constructor (`__init__`)** para inicializar atributos.
 3. Los métodos definen las **acciones** de los objetos.
 4. Usa `self` para acceder a atributos y métodos de un objeto dentro de la clase.
+
+**Anexo Teórico**: 💍 [Clases y Objetos](https://docs.python.org/es/3.13/tutorial/classes.html)
