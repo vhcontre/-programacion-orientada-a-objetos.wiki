@@ -173,7 +173,7 @@
    ISBN: 978-1590595190.  
    Capítulo 6: Classes and Object-Oriented Programming.
 
-3. Python Software Foundation. (n.d.). *Private Variables*. En [[Python Official Documentation](https://docs.python.org/3/tutorial/classes.html#private-variables)](https://docs.python.org/3/tutorial/classes.html#private-variables).
+3. Python Software Foundation. (n.d.). *Private Variables*. En [Python Official Documentation](https://docs.python.org/es/3.13/tutorial/classes.html#private-variables).
 
 ---
 
