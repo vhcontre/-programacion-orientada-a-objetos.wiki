@@ -1,181 +1,156 @@
-### **Abstracción y Encapsulamiento**
-#### **Objetivos**
-1. Comprender qué es la abstracción y cómo se utiliza para simplificar sistemas complejos.
-2. Explorar el concepto de encapsulamiento y su importancia en la POO.
-3. Implementar atributos privados y métodos en Python para proteger datos.
+### **Clases y Objetos**
+
+#### **Teoría**
+
+La semana 2 profundiza en los conceptos esenciales para manejar clases y objetos en Python.
 
 ---
 
-#### **Teoría Conceptual**
+#### **1. Clases**
+Una clase es un **molde** o **plantilla** para crear objetos. Define los atributos (datos) y métodos (funciones) que todos los objetos de esa clase compartirán.
 
-1. **Abstracción:**
-   - La abstracción consiste en ocultar los detalles internos de una clase y mostrar únicamente las funcionalidades relevantes al usuario.  
-   - Ayuda a enfocarse en lo que hace un objeto en lugar de cómo lo hace.  
+**Sintaxis básica**:
+```python
+class NombreClase:
+    # Constructor
+    def __init__(self, atributo1, atributo2):
+        self.atributo1 = atributo1
+        self.atributo2 = atributo2
+    
+    # Método
+    def metodo(self):
+        print("Este es un método.")
+```
 
-   **Ejemplo del mundo real:** Un automóvil tiene un volante y pedales que permiten manejarlo (interfaz visible). Los detalles del motor, transmisión y otros mecanismos internos están ocultos.
-
-2. **Encapsulamiento:**
-   - El encapsulamiento restringe el acceso directo a algunos de los atributos y métodos de un objeto para proteger la integridad de los datos.  
-   - Se logra mediante el uso de atributos privados y métodos específicos para acceder y modificar esos datos.
-
-   En Python:  
-   - Los atributos privados se definen utilizando un guion bajo (`_`) o dos guiones bajos (`__`).
-   - Métodos **getter** y **setter** proporcionan una forma controlada de acceder o modificar los atributos privados.
+**Componentes clave de una clase**:
+1. **Nombre de la clase**: Usa la convención de "PascalCase" (mayúsculas al inicio de cada palabra).
+2. **Atributos**: Variables asociadas a la clase u objeto.
+3. **Métodos**: Funciones que definen comportamientos para la clase.
 
 ---
 
-#### **Ejemplos Prácticos**
+#### **2. Objetos**
+Un objeto es una **instancia** de una clase. Cada objeto tiene:
+- Sus propios datos (atributos).
+- Acceso a los métodos definidos en su clase.
 
-1. **Abstracción en Python:**
+**Ejemplo**:
+```python
+# Definición de una clase
+class Persona:
+    def __init__(self, nombre, edad):
+        self.nombre = nombre
+        self.edad = edad
+    
+    def saludar(self):
+        print(f"Hola, soy {self.nombre} y tengo {self.edad} años.")
+
+# Crear un objeto
+persona1 = Persona("Víctor", 25)
+persona1.saludar()
+```
+
+---
+
+#### **3. Constructor (`__init__`)**
+El constructor es un método especial que se ejecuta automáticamente cuando se crea un objeto. Sirve para inicializar los atributos de un objeto.
+
+**Características**:
+- Siempre se llama `__init__`.
+- Recibe como primer argumento `self`, que se refiere a la instancia actual del objeto.
+
+**Ejemplo**:
+```python
+class Coche:
+    def __init__(self, marca, modelo, año):
+        self.marca = marca
+        self.modelo = modelo
+        self.año = año
+```
+
+---
+
+#### **4. Métodos**
+Los métodos son funciones definidas dentro de una clase. Se utilizan para realizar operaciones o definir comportamientos de los objetos.
+
+**Tipos de métodos**:
+1. **Métodos de instancia**: Usan `self` para acceder a los atributos y métodos de un objeto.
    ```python
-   class Cafetera:
-       def __init__(self):
-           self.__agua = 100  # Atributo privado (oculto)
-
-       def preparar_cafe(self):  # Método público (interfaz visible)
-           if self.__agua > 0:
-               self.__usar_agua()
-               print("☕ Café preparado")
-           else:
-               print("❌ No hay agua suficiente")
-
-       def __usar_agua(self):  # Método privado
-           self.__agua -= 10  # Reducir agua
-           print(f"Nivel de agua: {self.__agua}%")
-
-   # Crear un objeto
-   cafetera = Cafetera()
-   cafetera.preparar_cafe()  # Llamada al método público
+   def descripcion(self):
+       print(f"Este coche es un {self.marca} {self.modelo}.")
    ```
-   **Salida:**
-   ```
-   Nivel de agua: 90%
-   ☕ Café preparado
-   ```
+
+2. **Métodos de clase** (más adelante en el curso): Usan `@classmethod` y se relacionan con la clase en lugar de con objetos específicos.
+3. **Métodos estáticos** (más adelante en el curso): Usan `@staticmethod` y no dependen de la clase ni de los objetos.
 
 ---
 
-2. **Encapsulamiento con Atributos Privados y Métodos Getter y Setter:**
-   ```python
-   class Persona:
-       def __init__(self, nombre, edad):
-           self.nombre = nombre
-           self.__edad = edad  # Atributo privado
+#### **Práctica**
 
-       # Método Getter
-       def obtener_edad(self):
-           return self.__edad
+**Ejercicio 1: Definir una clase `Libro`.**
+- **Atributos**: `titulo`, `autor`, `anio`.
+- **Métodos**:
+  1. `descripcion()`: Imprime una descripción del libro.
+  2. `es_antiguo()`: Indica si el libro tiene más de 50 años.
+  
+**Solución sugerida**:
+```python
+class Libro:
+    def __init__(self, titulo, autor, anio):
+        self.titulo = titulo
+        self.autor = autor
+        self.anio = anio
+    
+    def descripcion(self):
+        print(f"{self.titulo}, escrito por {self.autor} en {self.anio}.")
+    
+    def es_antiguo(self):
+        if 2024 - self.anio > 50:
+            print(f"{self.titulo} es un libro antiguo.")
+        else:
+            print(f"{self.titulo} no es un libro antiguo.")
 
-       # Método Setter
-       def establecer_edad(self, nueva_edad):
-           if nueva_edad > 0:
-               self.__edad = nueva_edad
-           else:
-               print("La edad debe ser positiva")
+# Crear objetos y probar métodos
+libro1 = Libro("Cien años de soledad", "Gabriel García Márquez", 1967)
+libro1.descripcion()
+libro1.es_antiguo()
 
-   # Crear un objeto
-   persona = Persona("Ana", 25)
-   print(persona.obtener_edad())  # Usar el método getter
-
-   persona.establecer_edad(30)    # Usar el método setter
-   print(persona.obtener_edad())
-   ```
-   **Salida:**
-   ```
-   25
-   30
-   ```
-
----
-
-3. **Combinando Abstracción y Encapsulamiento:**
-   ```python
-   class CuentaBancaria:
-       def __init__(self, titular, saldo):
-           self.titular = titular
-           self.__saldo = saldo  # Atributo privado
-
-       def depositar(self, monto):
-           if monto > 0:
-               self.__saldo += monto
-               print(f"Depósito exitoso. Nuevo saldo: {self.__saldo}")
-           else:
-               print("Monto no válido")
-
-       def retirar(self, monto):
-           if monto <= self.__saldo:
-               self.__saldo -= monto
-               print(f"Retiro exitoso. Nuevo saldo: {self.__saldo}")
-           else:
-               print("Saldo insuficiente")
-
-   cuenta = CuentaBancaria("Juan", 1000)
-   cuenta.depositar(500)
-   cuenta.retirar(300)
-   cuenta.retirar(2000)  # Intentar retirar más de lo disponible
-   ```
-   **Salida:**
-   ```
-   Depósito exitoso. Nuevo saldo: 1500
-   Retiro exitoso. Nuevo saldo: 1200
-   Saldo insuficiente
-   ```
+libro2 = Libro("Sapiens", "Yuval Noah Harari", 2011)
+libro2.descripcion()
+libro2.es_antiguo()
+```
 
 ---
 
-#### **Ejercicio Propuesto**
-1. Crea una clase llamada `Libro` con los atributos privados `titulo`, `autor` y `precio`.
-2. Implementa métodos getter y setter para controlar el acceso a estos atributos.
-3. Agrega un método público que imprima los detalles del libro.
-4. Crea un objeto de la clase `Libro` y prueba los métodos implementados.
+**Ejercicio 2: Clase `Rectángulo` para calcular área y perímetro.**
+- **Atributos**: `base`, `altura`.
+- **Métodos**:
+  1. `calcular_area()`: Devuelve el área del rectángulo.
+  2. `calcular_perimetro()`: Devuelve el perímetro.
+
+**Solución sugerida**:
+```python
+class Rectangulo:
+    def __init__(self, base, altura):
+        self.base = base
+        self.altura = altura
+    
+    def calcular_area(self):
+        return self.base * self.altura
+    
+    def calcular_perimetro(self):
+        return 2 * (self.base + self.altura)
+
+# Crear un objeto y probar los métodos
+rectangulo1 = Rectangulo(10, 5)
+print(f"Área: {rectangulo1.calcular_area()}")  # Área: 50
+print(f"Perímetro: {rectangulo1.calcular_perimetro()}")  # Perímetro: 30
+```
 
 ---
 
-#### **Ampliación Conceptual**
-
-1. **Control de Acceso en Python:**
-   - **Atributos públicos:** Se puede acceder directamente.
-   - **Atributos protegidos (`_atributo`):** Convención para indicar que no deberían modificarse directamente.
-   - **Atributos privados (`__atributo`):** Se ocultan del acceso externo.
-
-2. **Propiedades (`@property`):**
-   - En Python, los métodos getter y setter se pueden simplificar usando decoradores (`@property` y `@nombre.setter`), que transforman métodos en propiedades.
-
-   **Ejemplo básico:**
-   ```python
-   class Producto:
-       def __init__(self, nombre, precio):
-           self.nombre = nombre
-           self.__precio = precio
-
-       @property
-       def precio(self):
-           return self.__precio
-
-       @precio.setter
-       def precio(self, nuevo_precio):
-           if nuevo_precio > 0:
-               self.__precio = nuevo_precio
-           else:
-               print("El precio debe ser positivo")
-   ```
-
----
-
-#### **Referencias Bibliográficas**
-
-1. Lutz, M. (2013). *Learning Python*. O'Reilly Media.  
-   ISBN: 978-1449355739.  
-   Capítulo 27: Object Oriented Programming.
-
-2. Hetland, M. (2005). *Beginning Python: From Novice to Professional*. Apress.  
-   ISBN: 978-1590595190.  
-   Capítulo 6: Classes and Object-Oriented Programming.
-
-3. Python Software Foundation. (n.d.). *Private Variables*. En [Python Official Documentation](https://docs.python.org/es/3.13/tutorial/classes.html#private-variables).
-
----
-
-### **Tarea**
-- Diseña una clase `Banco` con atributos privados como `clientes` (lista) y métodos para agregar y listar clientes de forma segura.
-- Implementa métodos que simulen operaciones bancarias básicas (depósitos y retiros) protegiendo los datos de cada cliente.
+#### **Conceptos clave a recordar**
+1. Las **clases** son plantillas; los **objetos** son instancias.
+2. Usa el **constructor (`__init__`)** para inicializar atributos.
+3. Los métodos definen las **acciones** de los objetos.
+4. Usa `self` para acceder a atributos y métodos de un objeto dentro de la clase.
