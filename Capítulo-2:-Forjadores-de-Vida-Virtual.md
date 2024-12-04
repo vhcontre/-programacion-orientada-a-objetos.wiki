@@ -109,6 +109,6 @@ Consciente de que la repetición espaciada mejora la retención, Ada planeó rev
 2. **Analogía:** Clases como recetas; objetos como pasteles únicos.  
 3. **Técnica neurocientífica:** Aprender creando activa el pensamiento crítico y mejora la memoria.  
 
-**Anexo Teórico**: 💍 [Introducción a POO](https://github.com/vhcontre/-programacion-orientada-a-objetos/wiki/X%E2%80%90Anexo-2)
+**Anexo Teórico**: 💍 [Clases y Objetos](https://github.com/vhcontre/-programacion-orientada-a-objetos/wiki/X%E2%80%90Anexo-2)
 
 **Avance al próximo capítulo:** En la siguiente lección, los estudiantes aprenderán a proteger los atributos de sus objetos a través de la **encapsulación**.  
