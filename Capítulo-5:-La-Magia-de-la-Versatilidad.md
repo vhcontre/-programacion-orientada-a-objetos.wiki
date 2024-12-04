@@ -178,4 +178,6 @@ Ada dejó el siguiente ejercicio:
 2. **Analogía:** Artistas en un circo o músicos en una orquesta.  
 3. **Técnica neurocientífica:** Variabilidad controlada fortalece la comprensión al aplicar conceptos en diferentes contextos.  
 
+**Anexo Teórico**: 💍 [Polimorfismo] (https://github.com/vhcontre/-programacion-orientada-a-objetos/wiki/X%E2%80%90Anexo-5)
+
 **Avance al próximo capítulo:** En la siguiente lección, los estudiantes explorarán cómo manejar **excepciones** para crear programas más robustos y preparados para el cambio.  
