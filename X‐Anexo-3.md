@@ -1,8 +1,4 @@
-¡Vamos a ello! Aquí está el desarrollo detallado para la **Semana 2: Abstracción y Encapsulamiento**.
-
----
-
-### **Semana 2: Abstracción y Encapsulamiento**
+### **Abstracción y Encapsulamiento**
 
 #### **Objetivos**
 1. Comprender qué es la abstracción y cómo se utiliza para simplificar sistemas complejos.
@@ -184,7 +180,3 @@
 ### **Tarea**
 - Diseña una clase `Banco` con atributos privados como `clientes` (lista) y métodos para agregar y listar clientes de forma segura.
 - Implementa métodos que simulen operaciones bancarias básicas (depósitos y retiros) protegiendo los datos de cada cliente.
-
----
-
-¿Continuamos con la **Semana 3** o ajustamos algún detalle de esta? 😊
